@@ -38,8 +38,8 @@ http://103.151.60.162:2122/play/a030/index.m3u8?hls
 #https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 http://live.ftpbdlive.com:8080/auth/TZW1rjJLvLb6rKp7yTE0vBfNK6tXdv5XAUf6AuvVmAGixJ8G_6Ie7cHXLePkwmDtyaq0G1Su_ZcdAQXQRwdbL6gc6KiGIPtdUF-qHQbWbXJmGiETBXY_B2_C6fZwHrbSnGRlN_9ClEYWXqecN2_fbOdyNnDYfTAis28kiy43raYCo8DD-w6rxI76KJYAKe5vvdgB_4ZYghEHjq5Zsn7W5rNgZ56PD-VewlvbRYK9EX1O5DTVwaukIwjUn1EWQw3kloQ-RV1cIiWl9iaKKDl7PypOGPTpJFK5Imxyo3jLROWIx3aYh98rUCf2JW749IvPC07uwbi25FSNOk4tFOe3CL42dW0M3STTUHO-PLzPX-RjNSnrhpFk_9qVaaJ-Ro8fgxFqJRSnsYUWuRzN2J1J8OYy-hs5p7WaHWAh_6Ks7mnXGxSRNdPZX1R2Y70-lufWfFpZKJxRa1Few46XnE83ZZ1sTdyD-Kh3iTd9qqbj29PFfq5kvRAdlVj0HgM0exkT5-AEcjIrpBy4KO2MQ6ytDP3kWbLJ54u_j9jDSLrsGzbUQru5Lu7Q_uIOd5iwJhIBJZraQs6MQePmfPJLsWbyoflaZnoTYEK5y8bCroLERZNdGoxS45mL5OrpQG_Bctr7
 
-
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/q3rN5Jmp/Star-Sports-Select-1-HD.jpg",Star Sports Select 2 HD
+http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZsXQFRL/gametiles-com-banglalink-toffee.jpg",Toffee
 https://tvsen7.aynascope.net/zY3hJ7pQ2vM5gD8s/tracks-v1a1/mono.ts.m3u8
