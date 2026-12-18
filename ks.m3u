@@ -56,11 +56,11 @@ https://video1.getstreamhosting.com:1936/eycqczsxka/eycqczsxka/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ahan443/logo/refs/heads/main/atn%20bangla.png",ATN Bangla
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
-
+#https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W4SwWtd3/20240822-225840.png",ATN News
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-http://103.151.60.188:12345/hls/tab_7sz3wva/index.m3u8?t=1789721422314
+https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5NFp4xR7/20240822-225600.png",Boishakhi
 #EXTVLCOPT:http-user-agent=DevM3U-Player
@@ -73,6 +73,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3WS3tVK/20240822-225402.png",Channel i
 #EXTVLCOPT:http-user-agent=DevM3U-Player
 https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W3WS3tVK/20240822-225402.png",Channel i
+https://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_i&sm=.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3rqnQyn0/20240822-225501.png",N TV
 #EXTVLCOPT:http-user-agent=DevM3U-Player
@@ -128,7 +130,9 @@ https://live1.entertv.com.bd/entertv/index.fmp4.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BnBz3S8W/20240822-230603.png",Ekattor HD
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+#https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hvmC5cF5/20240822_230837.png",DBC News
 #EXTVLCOPT:http-user-agent=DevM3U-Player
@@ -224,50 +228,51 @@ https://drk6xq0vhn.gpcdn.net/live/ten_5_hd_720/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="channel_1" tvg-name="Channel 1" group-title="Live TV", Channel 1
+#EXTINF:-1 tvg-id="channel_1" tvg-name="Channel 1", Channel 1
 http://103.16.24.4:8083/1.m3u8
 
-#EXTINF:-1 tvg-id="channel_2" tvg-name="Channel 2" group-title="Live TV", Channel 2
+#EXTINF:-1 tvg-id="channel_2" tvg-name="Channel 2", Channel 2
 http://103.16.24.4:8083/2.m3u8
 
-#EXTINF:-1 tvg-id="channel_3" tvg-name="Channel 3" group-title="Live TV", Channel 3
+#EXTINF:-1 tvg-id="channel_3" tvg-name="Channel 3", Channel 3
 http://103.16.24.4:8083/3.m3u8
 
-#EXTINF:-1 tvg-id="channel_4" tvg-name="Channel 4" group-title="Live TV", Channel 4
+#EXTINF:-1 tvg-id="channel_4" tvg-name="Channel 4", Channel 4
 http://103.16.24.4:8083/4.m3u8
 
-#EXTINF:-1 tvg-id="channel_5" tvg-name="Channel 5" group-title="Live TV", Channel 5
+#EXTINF:-1 tvg-id="channel_5" tvg-name="Channel 5", Channel 5
 http://103.16.24.4:8083/5.m3u8
 
-#EXTINF:-1 tvg-id="channel_6" tvg-name="Channel 6" group-title="Live TV", Channel 6
+#EXTINF:-1 tvg-id="channel_6" tvg-name="Channel 6", Channel 6
 http://103.16.24.4:8083/6.m3u8
 
-#EXTINF:-1 tvg-id="channel_7" tvg-name="Channel 7" group-title="Live TV", Channel 7
+#EXTINF:-1 tvg-id="channel_7" tvg-name="Channel 7", Channel 7
 http://103.16.24.4:8083/7.m3u8
 
-#EXTINF:-1 tvg-id="channel_8" tvg-name="Channel 8" group-title="Live TV", Channel 8
+#EXTINF:-1 tvg-id="channel_8" tvg-name="Channel 8", Channel 8
 http://103.16.24.4:8083/8.m3u8
 
-#EXTINF:-1 tvg-id="channel_9" tvg-name="Channel 9" group-title="Live TV", Channel 9
+#EXTINF:-1 tvg-id="channel_9" tvg-name="Channel 9", Channel 9
 http://103.16.24.4:8083/9.m3u8
 
-#EXTINF:-1 tvg-id="channel_10" tvg-name="Channel 10" group-title="Live TV", Channel 10
+#EXTINF:-1 tvg-id="channel_10" tvg-name="Channel 10", Channel 10
 http://103.16.24.4:8083/10.m3u8
 
-#EXTINF:-1 tvg-id="channel_11" tvg-name="Channel 11" group-title="Live TV", Channel 11
+#EXTINF:-1 tvg-id="channel_11" tvg-name="Channel 11", Channel 11
 http://103.16.24.4:8083/11.m3u8
 
-#EXTINF:-1 tvg-id="channel_12" tvg-name="Channel 12" group-title="Live TV", Channel 12
+#EXTINF:-1 tvg-id="channel_12" tvg-name="Channel 12", Channel 12
 http://103.16.24.4:8083/12.m3u8
 
-#EXTINF:-1 tvg-id="channel_13" tvg-name="Channel 13" group-title="Live TV", Channel 13
+#EXTINF:-1 tvg-id="channel_13" tvg-name="Channel 13", Channel 13
 http://103.16.24.4:8083/13.m3u8
 
-#EXTINF:-1 tvg-id="channel_14" tvg-name="Channel 14" group-title="Live TV", Channel 14
+#EXTINF:-1 tvg-id="channel_14" tvg-name="Channel 14, Channel 14
 http://103.16.24.4:8083/14.m3u8
 
-#EXTINF:-1 tvg-id="channel_15" tvg-name="Channel 15" group-title="Live TV", Channel 15
+#EXTINF:-1 tvg-id="channel_15" tvg-name="Channel 15, Channel 15
 http://103.16.24.4:8083/15.m3u8
+
 
 
 
