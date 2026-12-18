@@ -1,7 +1,7 @@
 #================================
 #EXTINF:-1 tvg-id="tapmad-17375" tvg-logo="https://surl.li/smhtwl", TAPMAD
 #https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
-http://103.16.24.4:8083/4.m3u8
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hPFm6ZkB/T-Sports-logo-svg.png",T Sports HD
@@ -20,7 +20,8 @@ https://bdtop1.tvhunter.top/dfdf/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8cYLb3kY/Star-Sports-1-HD.jpg",UEFA NATIONAL LEAGUE 
 #https://seriealeague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
-http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8
+#http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3NGbmgY2/Star-Sports-2.jpg",Star Sports 2 HD
 #https://tvsen5.aynascope.net/cXPB2LKkErN9/tracks-v1a1/mono.ts.m3u8
@@ -48,11 +49,8 @@ https://tvsen7.aynascope.net/zY3hJ7pQ2vM5gD8s/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ahan443/logo/refs/heads/main/btv%20news.png",BTV News
 #EXTVLCOPT:http-user-agent=DevM3U-Player
 #https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8
-http://103.151.60.162:2122/play/a030/index.m3u8?hls
+https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/R0J6rLBn/r2Pe-JQRk-KVBJNHu-A1u-ABt-MFat3ZFl-Xm4oj-Tt5SWI.png",Bangla 1
-#EXTVLCOPT:http-user-agent=DevM3U-Player
-https://video1.getstreamhosting.com:1936/eycqczsxka/eycqczsxka/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ahan443/logo/refs/heads/main/atn%20bangla.png",ATN Bangla
 #EXTVLCOPT:http-user-agent=DevM3U-Player
@@ -72,7 +70,9 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3WS3tVK/20240822-225402.png",Channel i
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8#skym3u.dev
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3WS3tVK/20240822-225402.png",Channel i
 https://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_i&sm=.m3u8
 
@@ -82,11 +82,11 @@ https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8?e=1784102559&u=ee5437
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fy1KcFJf/20240822_225533.png",RTV
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-https://tvsen5.aynaott.com/RtvHD/tracks-v1a1/mono.ts.m3u8?e=1782665440
+https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L83Ngf3C/banglavision.webp",Banglavision
 #EXTVLCOPT:http-user-agent=DevM3U-Player
-https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate.jpg?x95285",Ananda TV
 #EXTVLCOPT:http-user-agent=DevM3U-Player
